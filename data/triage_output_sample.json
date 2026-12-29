@@ -1,0 +1,62 @@
+[
+  {
+    "src_ip": "10.20.88.50",
+    "event_count": 1,
+    "confidence": 0.67,
+    "status": "confirmed_threat",
+    "cited_evidence_ids": [
+      "SIM-014082"
+    ],
+    "matched_rules": [
+      "Z-SCORE:流量异常(Z=236.7)"
+    ]
+  },
+  {
+    "src_ip": "10.20.88.51",
+    "event_count": 1,
+    "confidence": 0.67,
+    "status": "confirmed_threat",
+    "cited_evidence_ids": [
+      "SIM-014083"
+    ],
+    "matched_rules": [
+      "Z-SCORE:流量异常(Z=222.3)"
+    ]
+  },
+  {
+    "src_ip": "10.20.88.52",
+    "event_count": 1,
+    "confidence": 0.67,
+    "status": "confirmed_threat",
+    "cited_evidence_ids": [
+      "SIM-014084"
+    ],
+    "matched_rules": [
+      "Z-SCORE:流量异常(Z=67.2)"
+    ]
+  },
+  {
+    "src_ip": "10.20.88.53",
+    "event_count": 1,
+    "confidence": 0.67,
+    "status": "confirmed_threat",
+    "cited_evidence_ids": [
+      "SIM-014085"
+    ],
+    "matched_rules": [
+      "Z-SCORE:流量异常(Z=71.4)"
+    ]
+  },
+  {
+    "src_ip": "10.20.88.54",
+    "event_count": 1,
+    "confidence": 0.67,
+    "status": "confirmed_threat",
+    "cited_evidence_ids": [
+      "SIM-014086"
+    ],
+    "matched_rules": [
+      "Z-SCORE:流量异常(Z=67.7)"
+    ]
+  }
+]

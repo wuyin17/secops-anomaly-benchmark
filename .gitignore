@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+# 避免将本地内部测试报告或截图误推到公开仓库
+*.docx
